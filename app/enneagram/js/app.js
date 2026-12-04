@@ -61,6 +61,7 @@
       '<button type="button" class="btn primary" data-action="start">开始九鉴</button>' +
       '<a class="btn ghost" href="../">八维测</a>' +
       '<a class="btn ghost" href="../anime/">漫鉴</a>' +
+      '<a class="btn ghost" href="../fun/">趣测</a>' +
       "</div>" +
       '<ul class="meta-line"><li>' +
       TOTAL +

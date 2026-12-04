@@ -12,6 +12,7 @@
 | 寰鉴（外国历史人物） | https://sherly2026.github.io/MBTI-Lab/world/ |
 | 漫鉴（动漫人物） | https://sherly2026.github.io/MBTI-Lab/anime/ |
 | 九鉴（九型人格） | https://sherly2026.github.io/MBTI-Lab/enneagram/ |
+| 趣测（流行短测合集） | https://sherly2026.github.io/MBTI-Lab/fun/ |
 
 仓库设置：Settings → Pages → Source 选 **GitHub Actions**。
 
@@ -68,6 +69,15 @@
 | 逻辑 | 九型主测 → 得分条 / 主型·翼型详析 / 可能的 MBTI → 确认 MBTI → 跨库匹配 |
 | 结果 | 灵塑动物、史鉴中国人物、寰鉴外国人物、漫鉴动漫角色 + 综合性格解析 |
 
+## 7. 趣测（流行短测合集）
+
+| 项目 | 内容 |
+|------|------|
+| 套数 | 10 套独立短测 |
+| 题量 | 每套 8 题，约 2–3 分钟 |
+| 主题 | 浓淡 / 敏感 / 讨好 / 萌兽气场 / 古风人设 / 天赋 / 职途 / 城居 / 内缺 / 渴望 |
+| 入口 | `fun/` 合集页；单测可用 `?id=nongdan` 等形式直达 |
+
 ## 本地运行
 
 ```bash
@@ -80,6 +90,7 @@ python -m http.server 5173
 - 寰鉴：`http://localhost:5173/app/world/`
 - 漫鉴：`http://localhost:5173/app/anime/`
 - 九鉴：`http://localhost:5173/app/enneagram/`
+- 趣测：`http://localhost:5173/app/fun/`
 
 ## 目录
 
@@ -91,6 +102,7 @@ app/
   world/                  # 寰鉴（外国）
   anime/                  # 漫鉴（动漫）
   enneagram/              # 九鉴（九型）
+  fun/                    # 趣测（流行短测合集）
 .github/workflows/deploy-pages.yml
 ```
 

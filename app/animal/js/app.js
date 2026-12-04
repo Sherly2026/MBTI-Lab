@@ -47,6 +47,7 @@
       '<a class="btn ghost" href="../anime/">漫鉴</a>' +
       '<a class="btn ghost" href="../world/">寰鉴</a>' +
       '<a class="btn ghost" href="../enneagram/">九鉴</a>' +
+      '<a class="btn ghost" href="../fun/">趣测</a>' +
       "</div>" +
       '<ul class="meta-line"><li>' +
       TOTAL +
